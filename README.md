@@ -1,9 +1,9 @@
 # Personal Portfolio Website
 
-## 👩‍💻 About
+##  About
 This is my personal portfolio website built using HTML, CSS, and JavaScript.
 
-## 🚀 Features
+##  Features
 - Responsive design
 - Skills section
 - Projects section
