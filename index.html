@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deekshitha | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS LINK (VERY IMPORTANT) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+  <div class="container nav-container">
+    <h2 class="logo">Deekshitha</h2>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="section">
+  <div class="container">
+    <h1>Hello, I'm <span>Deekshitha</span></h1>
+    <p class="subtitle">Full Stack Web Developer</p>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <p>📧 deekshithaemandi2007@gmail.com</p>
+      <p>📱 +91 9032881620</p>
+    </div>
+
+    <button onclick="scrollToContact()">Contact Me</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section light-bg">
+  <div class="container">
+    
+    <div class="main-box">
+      <h2>About Me</h2>
+      <p class="about-text">
+        I am an enthusiastic AIML student with a growing passion for full stack web development. 
+        I enjoy designing and developing clean, user-friendly interfaces that provide a seamless user experience.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="container">
+
+    <div class="main-box">
+      <h2>Skills</h2>
+
+      <div class="skills">
+
+        <div class="skill-box">HTML</div>
+        <div class="skill-box">CSS</div>
+        <div class="skill-box">JavaScript</div>
+        <div class="skill-box">React.js</div>
+        <div class="skill-box">Node.js</div>
+        <div class="skill-box">Express.js</div>
+        <div class="skill-box">MongoDB</div>
+        <div class="skill-box">MySQL</div>
+        <div class="skill-box">Git & GitHub</div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section light-bg">
+  <div class="container">
+
+    <div class="main-box">
+      <h2>Projects</h2>
+
+      <div class="projects">
+
+        <div class="project-card">
+          <h3>Personal Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio website built using HTML, CSS, and JavaScript 
+            to showcase my skills, projects, and contact information with a clean and 
+            user-friendly interface.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Student Counselling Form</h3>
+          <p>
+            A web-based student counselling form designed to collect student information 
+            such as personal details, academic background, and interests. Built using HTML, 
+            CSS, and JavaScript with a focus on clean layout and user-friendly form design.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section light-bg">
+  <div class="container">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact-wrapper">
+
+      <!-- LEFT SIDE -->
+      <div class="contact-info-box">
+        <h3>Contact Information</h3>
+        <p>Open to internship opportunities and learning experiences in web development and AI.</p>
+
+        <p><strong>Email:</strong> deekshithaemandi2007@gmail.com</p>
+        <p><strong>Phone:</strong> +91 9032881620</p>
+        <p><strong>Location:</strong> India</p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="contact-form-box">
+        <form onsubmit="submitForm(event)">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" rows="5"></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Deekshitha | Portfolio</p>
+</footer>
+
+<div id="popup" class="popup">
+  <div class="popup-box">
+    <h3>Message Sent !</h3>
+    <p>Thank you! I will get back to you soon.</p>
+    <button onclick="closePopup()">OK</button>
+  </div>
+</div>
+
+<!-- JS LINK -->
+<script src="script.js">
+</script>
+
+</body>
+</html>
