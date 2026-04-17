@@ -1,21 +1,21 @@
 # Personal Portfolio Website
 
-##  About
+## About
 This is my personal portfolio website built using HTML, CSS, and JavaScript.
 
-##  Features
+## Features
 - Responsive design
 - Skills section
 - Projects section
 - Contact form with popup
 
-## 🛠 Technologies Used
+## Technologies Used
 - HTML
 - CSS
 - JavaScript
 
-## 🔗 Live Website
+## Live Website
 https://deekshitha711.github.io/FUTURE_FS_01/
 
-## 📌 Author
+## Author
 Deekshitha
