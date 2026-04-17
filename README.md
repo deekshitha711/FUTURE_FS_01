@@ -1,13 +1,15 @@
 # Personal Portfolio Website
 
 ## About
-This is my personal portfolio website built using HTML, CSS, and JavaScript.
+This is my personal portfolio website built using HTML, CSS, and JavaScript.  
+It showcases my skills, projects, and contact information.
 
 ## Features
 - Responsive design
-- Skills section
-- Projects section
-- Contact form with popup
+- Smooth scrolling navigation
+- Skills section with hover effects
+- Project showcase
+- Contact form with popup message
 
 ## Technologies Used
 - HTML
